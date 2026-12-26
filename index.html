@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Meal plan and shopping</title>
+<meta name="claude:search" content="Household healthy-eating planner for two. Tabs hold a 7-day meal plan with swaps, one full live shopping list where each product turns green when it is in the cupboard, a weight record with a chart, a weekly reflection on how well the plan was kept with a log of off-plan moments, food swaps, and links that look up each product’s current price on the Tesco, Waitrose and Lidl websites. Colourful with small food drawings and a banner of Thessaloniki’s White Tower and Dundee’s ship Discovery; also a diet tracker, grocery checklist or weight log.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14191e);--ink:light-dark(#1f2830,#eef1f3);--mute:light-dark(#56616b,#a9b4bd);--line:light-dark(#d5dade,#36424c);--soft:light-dark(#f1f3f4,#1f272e);
+--blue:light-dark(#2563a8,#8fc0f2);--org:light-dark(#b04d14,#f3a877);--grn:light-dark(#357043,#93d0a2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Nunito Sans",Calibri,sans-serif;overflow-x:clip}
+h2{font-size:26px;line-height:1.1;margin:0}h3{font-size:18px;margin:0}p{margin:0}ul{list-style:none;margin:0;padding:0}
+button,.btn{font:600 16px "Nunito Sans",sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button.pri{background:#22313f;border-color:#22313f;color:#fff}
+input:not([type=checkbox]),select{font:16px "Nunito Sans",sans-serif;min-height:44px;padding:0 10px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);width:100%}
+:focus-visible{outline:3px solid #f6b73c;outline-offset:2px}
+input[type=checkbox]{appearance:none;flex:none;width:26px;height:26px;margin:0;border:2px solid var(--h,var(--mute));border-radius:6px;background:var(--bg);cursor:pointer}
+input[type=checkbox]:checked{background:var(--c,#357043) url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M4 10.5l4 4 8-9" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>')}
+.ic{width:32px;height:32px;flex:none}small,.mute{color:var(--mute)}small{font-size:14px}
+.wrap{max-width:1200px;margin:auto;padding:18px 16px 40px}.bar{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-bottom:14px}.bar>:first-child{flex:1 1 240px}
+.tk{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-basket" viewBox="0 0 100 100"><path d="M20 45 L38 14 M80 45 L62 14" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M8 42H92L82 88H18Z" fill="#F6B73C"/><path d="M34 54V78M50 54V78M66 54V78" stroke="#22313F" stroke-width="5" stroke-linecap="round"/></symbol><symbol id="i-pot" viewBox="0 0 100 100"><path d="M22 32H78L70 90H30Z" fill="#fff" stroke="#2B6CB0" stroke-width="4"/><rect x="16" y="20" width="68" height="13" rx="5" fill="#2B6CB0"/><circle cx="43" cy="60" r="9" fill="#C2355B"/><circle cx="58" cy="64" r="9" fill="#6B4FA0"/></symbol><symbol id="i-bread" viewBox="0 0 100 100"><path d="M18 48C4 40 12 18 34 18H66C88 18 96 40 82 48V86H18Z" fill="#D9964A" stroke="#9A5F22" stroke-width="4"/><path d="M36 34L44 46M52 34L60 46" stroke="#9A5F22" stroke-width="5" stroke-linecap="round"/></symbol><symbol id="i-tin" viewBox="0 0 100 100"><rect x="22" y="18" width="56" height="68" fill="#C9D1D9"/><rect x="22" y="34" width="56" height="38" fill="#D6402F"/><ellipse cx="50" cy="86" rx="28" ry="8" fill="#A9B4BE"/><ellipse cx="50" cy="18" rx="28" ry="8" fill="#E8ECEF" stroke="#8A96A1" stroke-width="3"/><circle cx="50" cy="53" r="11" fill="#fff"/></symbol><symbol id="i-corn" viewBox="0 0 100 100"><ellipse cx="50" cy="44" rx="17" ry="36" fill="#F6C334"/><path d="M42 16V70M50 10V76M58 16V70M35 32H65M34 46H66M36 60H64" stroke="#D99A1C" stroke-width="3"/><path d="M50 94C22 86 22 58 28 46C36 64 44 74 50 94C56 74 64 64 72 46C78 58 78 86 50 94Z" fill="#4F9D4B"/></symbol><symbol id="i-steak" viewBox="0 0 100 100"><path d="M14 52C12 26 40 14 62 20C88 26 94 54 78 70C62 86 18 86 14 52Z" fill="#C8433F" stroke="#F3D9CF" stroke-width="7"/><circle cx="62" cy="44" r="9" fill="#F3D9CF"/><path d="M30 50C36 58 44 62 54 64" stroke="#F3D9CF" stroke-width="4" fill="none"/></symbol><symbol id="i-snow" viewBox="0 0 100 100"><g stroke="#3A8FC4" stroke-width="7" stroke-linecap="round"><path d="M50 10V90M15 30L85 70M15 70L85 30"/><path d="M40 16L50 26L60 16M40 84L50 74L60 84M15 43L29 38L26 23M85 57L71 62L74 77M15 57L29 62L26 77M85 43L71 38L74 23" fill="none" stroke-width="5"/></g></symbol><symbol id="i-milk" viewBox="0 0 100 100"><path d="M28 40L38 18H62L72 40V90H28Z" fill="#fff" stroke="#3E7D4C" stroke-width="4"/><rect x="36" y="8" width="28" height="11" fill="#3E7D4C"/><rect x="28" y="52" width="44" height="22" fill="#8CC59A"/></symbol><symbol id="i-egg" viewBox="0 0 100 100"><path d="M50 10C70 10 84 44 84 60C84 80 68 92 50 92C32 92 16 80 16 60C16 44 30 10 50 10Z" fill="#F1C9A0" stroke="#C48F5C" stroke-width="4"/><ellipse cx="38" cy="38" rx="6" ry="11" fill="#FBE8D4"/></symbol><symbol id="i-carrot" viewBox="0 0 100 100"><path d="M28 36C36 24 58 26 66 38C64 60 52 80 40 96C30 80 24 56 28 36Z" fill="#F0852D" transform="rotate(20 50 50)"/><path d="M58 30C50 16 54 8 58 4C64 12 64 20 62 28C70 14 80 12 86 14C84 24 76 32 62 34Z" fill="#4F9D4B"/><path d="M42 48L52 52M36 64L44 67" stroke="#C4611A" stroke-width="4" stroke-linecap="round"/></symbol><symbol id="i-tomato" viewBox="0 0 100 100"><circle cx="50" cy="56" r="36" fill="#D6402F"/><path d="M50 30L30 22L42 34L34 46L50 36L66 46L58 34L70 22ZM50 32V10" fill="#4F9D4B" stroke="#4F9D4B" stroke-width="4" stroke-linejoin="round"/></symbol><symbol id="i-apple" viewBox="0 0 100 100"><path d="M50 32C30 18 10 34 14 58C18 82 36 96 50 88C64 96 82 82 86 58C90 34 70 18 50 32Z" fill="#7DB843"/><path d="M50 32C50 20 54 12 60 8" stroke="#7A4B22" stroke-width="6" fill="none" stroke-linecap="round"/><path d="M58 22C66 10 78 10 84 14C78 26 68 28 58 22Z" fill="#3E7D4C"/></symbol></svg>
+<style>
+.top{position:sticky;top:0;z-index:3;background:#22313f;color:#fff}
+.hd{max-width:1200px;margin:auto;display:flex;align-items:center;gap:12px;padding:10px 16px 4px}.hd svg{width:44px;height:44px;flex:none}
+h1{font-size:clamp(20px,3.6vw,30px);line-height:1.05;margin:0;flex:1}#save{display:block;font-size:13px;font-weight:400;color:#cfd8df}#save.ok{color:#a9e3b8}#save.wait{color:#ffd27d}
+.hd p{font-size:15px;font-weight:600;text-align:right;line-height:1.25}
+nav{max-width:1200px;margin:auto;display:flex;padding:0 8px}
+nav a{flex:1 1 auto;max-width:170px;text-align:center;color:#fff;text-decoration:none;font-weight:600;padding:11px 2px 8px;border-bottom:5px solid transparent}
+@media(max-width:430px){nav{padding:0 2px}nav a{font-size:14px;padding-inline:1px}}nav a[aria-current]{border-color:#f6b73c;font-weight:800}
+#warn{background:#8c2f22;color:#fff;padding:8px 16px;text-align:center}
+</style>
+<div class="top"><div class="hd"><svg aria-hidden="true"><use href="#i-basket"/></svg><h1>Meal plan and shopping</h1><p><span id="when"></span><span id="save" role="status">Connecting…</span></p></div>
+<nav aria-label="Sections"><a href="#meals">Meals</a><a href="#shopping">Shopping</a><a href="#weight">Weight</a><a href="#reflection">Reflection</a><a href="#swaps">Swaps</a><a href="#prices">Prices</a></nav></div>
+<p id="warn" role="status" hidden></p>
+<style>#login{max-width:1168px;margin:16px auto 0;width:calc(100% - 32px)}#foot{max-width:1200px;margin:auto;padding:0 16px 40px}</style>
+<form class="wf" id="login" hidden><h3>Sign in to save online</h3><label>Email<input id="le" type="email" autocomplete="username" required></label><label>Password<input id="lp" type="password" autocomplete="current-password" required></label><button class="pri" id="lb">Sign in</button><p id="lm" role="status"></p></form>
+
+<style>
+.days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:16px}
+.days button{padding:6px 0;line-height:1.2;font-size:15px}.days small{display:block;color:inherit;font-size:13px;font-weight:400}
+.days button[aria-pressed=true]{background:#22313f;border-color:#22313f;color:#fff}.days .now{border-color:#e0962a}
+#mealgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px}
+.meal{border-radius:10px;padding:14px;background:var(--t);display:flex;flex-direction:column;gap:8px}
+.meal header{display:flex;align-items:center;gap:8px}.meal h3{flex:1;color:var(--h)}.meal .big{font-size:18px;font-weight:600;line-height:1.35}.meal .tk{margin-top:auto}
+.prep{margin-top:16px;border-radius:10px;padding:14px;background:var(--soft);display:flex;gap:12px;align-items:flex-start}
+.breakfast,.Lidl{--c:#b04d14;--h:light-dark(#a84a13,#f3a877);--t:light-dark(#fdf3e7,#33251b)}
+.lunch,.Tesco{--c:#2563a8;--h:light-dark(#2563a8,#8fc0f2);--t:light-dark(#eaf2fb,#1b2938)}
+.dinner{--c:#a8332c;--h:light-dark(#a8332c,#f2a49e);--t:light-dark(#fbecea,#371f1e)}
+.snack,.Waitrose{--c:#3a7548;--h:light-dark(#357043,#93d0a2);--t:light-dark(#ecf5ee,#1b2c22)}
+</style>
+<style>
+.cities{position:relative;display:flex;justify-content:space-around;align-items:flex-end;gap:8px;height:clamp(150px,24vw,230px);margin-bottom:20px;border-radius:10px;overflow:hidden;padding:12px 4px 0;background:linear-gradient(light-dark(#8cc4e6,#1c3a55),light-dark(#f9d9b0,#6b5560) 72%)}
+.cities::after{content:"";position:absolute;inset:auto 0 0;height:40px;background:light-dark(#2b6f98,#173c55)}
+.cities figure{position:relative;z-index:1;margin:0;height:100%;display:flex;flex-direction:column;align-items:center}.cities svg{display:block;flex:none;--k:clamp(108px,calc(24vw - 42px),188px);height:var(--k);width:calc(var(--k)*180/190)}.cities figure+figure svg{width:calc(var(--k)*230/172)}
+.cities figcaption{color:#fff;font-weight:800;font-size:17px;line-height:30px}
+</style>
+<div class="wrap" id="v-meals"><div class="cities"><figure><svg viewBox="0 -18 180 190" role="img" aria-label="The White Tower of Thessaloniki">
+<path d="M90 30V-17" stroke="#6b5a45" stroke-width="2.5"/><rect x="91" y="-15" width="37.8" height="25.2" fill="#0d5eaf"/><path d="M91 -10.8h37.8M91 -5.2h37.8M91 0.4h37.8M91 6.0h37.8" stroke="#fff" stroke-width="2.8"/><rect x="91" y="-15" width="14.0" height="14.0" fill="#0d5eaf"/><path d="M98.0 -15v14.0M91 -8.0h14.0" stroke="#fff" stroke-width="2.8"/>
+<g fill="#efe6d2"><rect x="68.0" y="24" width="6.5" height="7"/><rect x="77.5" y="24" width="6.5" height="7"/><rect x="87.0" y="24" width="6.5" height="7"/><rect x="96.5" y="24" width="6.5" height="7"/><rect x="68" y="30" width="44" height="26"/></g><path d="M96 30h16v26H96z" fill="#cbbd9f"/><rect x="86" y="38" width="7" height="13" rx="3.5" fill="#5e513d"/>
+<g fill="#f6efdf"><rect x="42.0" y="50" width="8" height="9"/><rect x="53.0" y="50" width="8" height="9"/><rect x="64.0" y="50" width="8" height="9"/><rect x="75.0" y="50" width="8" height="9"/><rect x="86.0" y="50" width="8" height="9"/><rect x="97.0" y="50" width="8" height="9"/><rect x="108.0" y="50" width="8" height="9"/><rect x="119.0" y="50" width="8" height="9"/><rect x="130.0" y="50" width="8" height="9"/><rect x="42" y="58" width="96" height="8"/><path d="M46 66h88l3 92H43z"/></g>
+<path d="M108 66h26l3 92h-25z" fill="#d3c6a9"/><path d="M42 66h96v3H42zM45 106h91v2.5H45z" fill="#c4b492"/>
+<g fill="#e6dbc2"><path d="M38 96h15v17l-7 7-8-7z"/><path d="M128 96h15v17l-8 7-7-7z" fill="#c4b492"/><path d="M82 82h0"/></g><g fill="#5e513d"><rect x="62" y="74" width="5" height="9" rx="2.5"/><rect x="88" y="70" width="5" height="9" rx="2.5"/><rect x="112" y="76" width="5" height="9" rx="2.5"/><rect x="74" y="96" width="5" height="9" rx="2.5"/><rect x="102" y="94" width="5" height="9" rx="2.5"/><rect x="58" y="116" width="5" height="9" rx="2.5"/><rect x="88" y="114" width="5" height="9" rx="2.5"/><rect x="114" y="118" width="5" height="9" rx="2.5"/><rect x="74" y="136" width="5" height="9" rx="2.5"/><rect x="104" y="134" width="5" height="9" rx="2.5"/><path d="M83 158v-13a7 7 0 0 1 14 0v13z"/></g>
+<path d="M14 158h152v14H14z" fill="#8f8776"/><path d="M14 158h152v4H14z" fill="#b5ac98"/></svg><figcaption>Thessaloniki</figcaption></figure><figure><svg viewBox="0 0 230 172" role="img" aria-label="The ship RRS Discovery in Dundee">
+<g stroke="#4a4f55" stroke-width="1" fill="none"><path d="M62 30L18 120M62 30L118 14M118 14L170 26M170 26L222 106M62 30L84 126M62 30L42 126M118 14L96 126M118 14L142 126M170 26L150 126M170 26L192 126M118 14L200 118"/></g>
+<path d="M62 128V28" stroke="#d9a441" stroke-width="3.5"/><path d="M45 66H79" stroke="#8a5a24" stroke-width="2.6"/><path d="M47 67q7.5 7 15 1q7.5 6 15 -1z" fill="#fffaf0"/><path d="M118 128V12" stroke="#d9a441" stroke-width="3.5"/><path d="M100 34H136" stroke="#8a5a24" stroke-width="2.6"/><path d="M102 35q8.0 7 16 1q8.0 6 16 -1z" fill="#fffaf0"/><path d="M94 56H142" stroke="#8a5a24" stroke-width="2.6"/><path d="M96 57q11.0 7 22 1q11.0 6 22 -1z" fill="#fffaf0"/><path d="M89 80H147" stroke="#8a5a24" stroke-width="2.6"/><path d="M91 81q13.5 7 27 1q13.5 6 27 -1z" fill="#fffaf0"/><path d="M170 128V24" stroke="#d9a441" stroke-width="3.5"/><path d="M153 44H187" stroke="#8a5a24" stroke-width="2.6"/><path d="M155 45q7.5 7 15 1q7.5 6 15 -1z" fill="#fffaf0"/><path d="M148 64H192" stroke="#8a5a24" stroke-width="2.6"/><path d="M150 65q10.0 7 20 1q10.0 6 20 -1z" fill="#fffaf0"/><path d="M144 86H196" stroke="#8a5a24" stroke-width="2.6"/><path d="M146 87q12.0 7 24 1q12.0 6 24 -1z" fill="#fffaf0"/>
+<path d="M62 118L36 104 62 92z" fill="#fffaf0"/><path d="M112 14h-15v9h15z" fill="#1f4f9e"/><path d="M112 14l-15 9M112 23l-15 -9" stroke="#fff" stroke-width="1.8"/>
+<rect x="86" y="104" width="12" height="24" fill="#d9a441"/><rect x="86" y="104" width="12" height="5" fill="#2b2f33"/><rect x="128" y="117" width="24" height="11" fill="#8a5a24"/><rect x="36" y="118" width="22" height="10" fill="#8a5a24"/>
+<path d="M192 126L226 104" stroke="#8a5a24" stroke-width="4" stroke-linecap="round"/>
+<path d="M20 122h12l6 5h154l12-6q-4 26-22 40H42Q24 150 20 122z" fill="#22262a"/><path d="M22.500 132q8 2 16 2h148l14-3" stroke="#f3ead6" stroke-width="3" fill="none"/><path d="M36 153h152q-3 5-6 8H42z" fill="#8c2f22"/></svg><figcaption>Dundee</figcaption></figure></div><div class="bar"><h2 id="mtitle"></h2><div style="display:flex;gap:8px"><button id="wprev">Earlier week</button><button id="wnext">Next week</button></div></div>
+<div class="days" id="days"></div><div id="mealgrid"></div>
+<div class="prep"><svg class="ic" aria-hidden="true"><use href="#i-snow"/></svg><div><h3>Get ready for tomorrow</h3><p id="prep"></p></div></div></div>
+
+<style>
+.prog{height:10px;border-radius:5px;background:var(--line);overflow:hidden;margin-bottom:14px}.prog i{display:block;height:100%;background:#357043;transition:width .25s}
+#shops{columns:300px;column-gap:16px}.shop{break-inside:avoid;padding-bottom:18px}
+.shop h3{display:flex;align-items:center;gap:8px;margin:0 0 6px}.shop ul{display:grid;gap:6px}
+.it{--h:light-dark(#a8780f,#e0b04a);border-radius:8px;background:light-dark(#fdf0cf,#3b3118)}.it label{display:flex;align-items:center;gap:10px;min-height:48px;padding:6px 12px;cursor:pointer}.it label span{flex:1}
+.it.on{--h:#2f6b3e;--c:#1f4d2b;background:#357043;color:#fff}.it.on input[type=checkbox]{border-color:#fff}
+.it.ed{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:8px;padding:10px;background:var(--soft)}.it.ed label{padding:0}
+.key{display:flex;align-items:center;gap:8px}.key i{width:22px;height:22px;border-radius:5px;background:light-dark(#fdf0cf,#3b3118);border:2px solid light-dark(#a8780f,#e0b04a)}.key.have i{background:#357043;border-color:#357043}
+#addf{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end;background:var(--soft);border-radius:10px;padding:14px;margin-top:16px}#addf h3{grid-column:1/-1}#addf label,.wf label{font-size:14px;font-weight:600}
+.how{min-height:44px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-bottom:8px}.notes{margin-top:16px;display:grid;gap:6px}
+</style>
+<div class="wrap" id="v-shopping" hidden><div class="bar"><h2>Shopping list</h2>
+<button id="edit" aria-pressed="false">Edit</button><button id="reset">Start a new week</button></div>
+<p class="how"><span class="key"><i></i><b id="cneed"></b></span><span class="key have"><i></i><b id="chave"></b></span><span id="moved" role="status"></span></p>
+<div class="prog"><i id="prog"></i></div><div id="shops"></div>
+<form id="addf"><h3>Add a product</h3><label>Product<input id="an" maxlength="60" required></label><label>Quantity<input id="aq" maxlength="20"></label><button class="pri">Add</button></form>
+<div class="notes"><p><b>Start a new week</b> puts everything you buy weekly back on the list. Rice, oats and other things that last stay green until you tap them again. Use Edit to change which is which.</p><p>Freeze fresh chicken and mince before the use-by date, in 300 g portions (one meal for two). Buy half the salad midweek, so it stays fresh.</p></div></div>
+
+<style>
+.ppl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-bottom:16px}
+.pp{border-radius:10px;padding:14px;background:var(--t)}.pp h3{color:var(--h)}.pp .now{font-size:40px;font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.pa{--h:var(--blue);--t:light-dark(#eaf2fb,#1b2938)}.pb{--h:var(--org);--t:light-dark(#fdf3e7,#33251b)}
+.wf{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;align-items:end;background:var(--soft);border-radius:10px;padding:14px;margin-bottom:16px}.wf h3,.wf p{grid-column:1/-1}
+#chart{width:100%;height:300px;display:block}#chart text{fill:var(--mute);font-size:13px}
+table{width:100%;border-collapse:collapse;margin-top:8px}th,td{text-align:left;padding:4px 6px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+details{margin-top:18px}summary{cursor:pointer;font-weight:600;min-height:44px;padding-top:10px}
+</style>
+<div class="wrap" id="v-weight" hidden><div class="bar"><h2>Weight record</h2><label class="tk"><input type="checkbox" id="unit"> Stones and pounds</label></div>
+<div class="ppl" id="ppl"></div>
+<form class="wf" id="wf"><h3>Add a weight</h3><label>Who<select id="who"></select></label><label>Date<input id="wd" type="date" required></label><label id="l1"><span id="u1"></span><input id="w1" type="number" inputmode="decimal" required></label><label id="l2" hidden>Pounds<input id="w2" type="number" min="0" max="13.9" step="0.1" inputmode="decimal"></label><button class="pri">Save weight</button><p id="wmsg" role="status" class="mute">Weigh once a week, on Monday morning before breakfast. Small ups and downs are normal.</p></form>
+<h3>Change since the first weigh-in</h3><svg id="chart" role="img" aria-label="Line chart of weight change for each person"></svg>
+<div id="log"></div>
+<details><summary>Change names</summary><div class="wf"><label>First person<input id="na" maxlength="20"></label><label>Second person<input id="nb" maxlength="20"></label></div></details></div>
+
+<style>
+@media(min-width:640px){#sf label:nth-of-type(4){grid-column:span 2}}@media(max-width:480px){.hd p{max-width:140px}}
+#rdays{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-bottom:20px}
+#rdays div{border-radius:8px;background:var(--soft);text-align:center;padding:8px 2px;line-height:1.25;font-size:15px}#rdays b{display:block}#rdays .dots{display:flex;justify-content:center;gap:3px;margin:7px 0}
+.dots i{width:9px;height:9px;border-radius:50%;border:2px solid var(--grn)}.dots .y{background:var(--grn)}#rdays .off{color:var(--org);font-weight:800;font-size:14px;min-height:18px}
+.rate{border:0;margin:0 0 14px;padding:0}.rate legend{font-weight:600;margin-bottom:6px;padding:0}.rate div{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.rate button{padding:4px;line-height:1.15;font-size:15px}.rate [aria-pressed=true]{background:#357043;border-color:#357043;color:#fff}
+#v-reflection h3{margin:26px 0 8px}#v-reflection .wf{margin-bottom:8px}#v-reflection .wf label.w{grid-column:1/-1}
+textarea{width:100%;min-height:104px;font:16px/1.45 "Nunito Sans",sans-serif;padding:10px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);resize:vertical}
+#think{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}#think label{font-weight:600}#think textarea{margin-top:6px;font-weight:400}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;padding:10px 0;border-bottom:1px solid var(--line)}.row>div{flex:1 1 220px}.row p{overflow-wrap:anywhere}
+</style>
+<div class="wrap" id="v-reflection" hidden><div class="bar"><h2 id="rtitle"></h2><div style="display:flex;gap:8px"><button id="rprev">Earlier week</button><button id="rnext">Next week</button></div></div>
+<p id="rsum" style="margin-bottom:10px"></p><div id="rdays"></div>
+<div id="rates"></div>
+<h3>Off-plan moments</h3><form class="wf" id="sf"><label>Day<select id="sd"></select></label><label>Meal<select id="sm"><option>Breakfast</option><option>Lunch</option><option>Dinner</option><option>Snack</option><option>Between meals</option></select></label><label>Who<select id="sp"></select></label><label>What<select id="sk"><option>Ate something else</option><option>Extra snack</option><option>Bigger portion</option><option>Takeaway or eating out</option><option>Sweets or dessert</option><option>Alcohol or sugary drink</option><option>Missed a meal</option><option>Other</option></select></label><label class="w">What happened, and why (optional)<input id="sn" maxlength="200"></label><button class="pri">Add</button></form><div id="slog"></div><p id="smsg" role="status"></p>
+<h3>Think about the week</h3><div id="think"><label>What went well<textarea id="tgood" maxlength="2000"></textarea></label><label>What was hard<textarea id="thard" maxlength="2000"></textarea></label><label>What we will do next week<textarea id="tnext" maxlength="2000"></textarea></label></div>
+<div id="past"></div></div>
+
+<style>
+#sw{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:0 28px}#sw li{padding:10px 0;border-bottom:1px solid var(--line)}#sw b{display:block}
+.sides{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 26px}.sides li{background:light-dark(#ecf5ee,#1b2c22);color:var(--grn);font-weight:600;padding:8px 14px;border-radius:8px}
+</style>
+<div class="wrap" id="v-swaps" hidden><h2>Pick any 2 sides with every dinner</h2><ul class="sides" id="sides"></ul><h2>If you don’t have it, use this</h2><ul id="sw"></ul></div>
+
+<style>
+.go{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:14px 0 26px}
+.go a{background:var(--c);color:#fff;border-radius:10px;padding:16px;text-decoration:none;font-size:20px;font-weight:800}.go small{display:block;color:#fff;font-weight:400;font-size:15px}
+.find{background:var(--soft);border-radius:10px;padding:14px;margin-bottom:24px}.find label{font-weight:600}
+.lk{display:flex;gap:8px;flex-wrap:wrap}.lk a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 12px;border-radius:8px;background:var(--c);color:#fff;font-weight:600;text-decoration:none;flex:1 1 auto}
+#pl li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding:8px 0;border-bottom:1px solid var(--line)}#pl li>span{flex:1 1 220px}#pl .lk{flex:0 1 300px}
+.go a:focus-visible,.lk a:focus-visible{outline-offset:3px}
+</style>
+<div class="wrap" id="v-prices" hidden><h2>Live prices</h2>
+<div class="go"><a class="Tesco" href="https://www.tesco.com/shop/en-GB/" target="_blank" rel="noopener">Tesco<small>All groceries with prices</small></a><a class="Waitrose" href="https://www.waitrose.com/ecom/shop/browse/groceries" target="_blank" rel="noopener">Waitrose<small>All groceries with prices</small></a><a class="Lidl" href="https://www.lidl.co.uk/c/food-offers/s10023092" target="_blank" rel="noopener">Lidl food offers<small>This week’s offers</small></a><a class="Lidl" href="https://www.lidl.co.uk/c/online-leaflets/s10023175" target="_blank" rel="noopener">Lidl leaflets<small>This week’s and next week’s</small></a></div>
+<div class="find"><label for="pq">Look up any product</label><input id="pq" maxlength="60" placeholder="For example, sirloin steak" autocomplete="off" style="margin:6px 0 10px"><div class="lk" id="pql"></div></div>
+<h2>Your products</h2><p class="mute">Each button searches that shop’s own website. Lidl shows only some of its food online, so a search there may find nothing.</p><ul id="pl"></ul></div>
+
+<div id="foot"><button id="out" hidden>Sign out</button></div>
+<script src="firebase-config.js"></script>
+<script>{
+const ITEMS=[{"id": "essential-beef-mince", "g": "Meat and eggs", "i": "steak", "n": "5% beef mince", "q": "3 × 250 g", "on": 1, "w": 1, "k": "5% beef mince"}, {"id": "chicken-breast-fillets", "g": "Meat and eggs", "i": "steak", "n": "Chicken breast fillets", "q": "3 × 1 kg", "on": 1, "w": 1, "k": "chicken breast"}, {"id": "free-range-eggs", "g": "Meat and eggs", "i": "steak", "n": "Free-range eggs", "q": "4 × 10", "on": 0, "w": 1, "k": "free range eggs"}, {"id": "skimmed-milk", "g": "Chilled", "i": "pot", "n": "Skimmed milk", "q": "4 pints", "on": 1, "w": 1, "k": "skimmed milk"}, {"id": "wafer-thin-ham", "g": "Chilled", "i": "pot", "n": "Wafer thin ham", "q": "400 g", "on": 0, "w": 1, "k": "cooked ham"}, {"id": "protein-shakes", "g": "Chilled", "i": "pot", "n": "Protein shakes", "q": "2", "on": 0, "w": 1, "k": "protein shake"}, {"id": "no-fat-free-natural-strained-greek-yogur", "g": "Chilled", "i": "pot", "n": "0% Greek yoghurt (not Greek style)", "q": "2 × 1 kg", "on": 0, "w": 1, "k": "0% greek yogurt"}, {"id": "nevill-s-wholemeal-wraps", "g": "Bread", "i": "bread", "n": "Wholemeal wraps", "q": "1 pack", "on": 0, "w": 1, "k": "wholemeal wraps"}, {"id": "wholemeal-batch-rolls", "g": "Bread", "i": "bread", "n": "Wholemeal rolls", "q": "6-pack", "on": 0, "w": 1, "k": "wholemeal rolls"}, {"id": "nevill-s-wholemeal-loaf", "g": "Bread", "i": "bread", "n": "Wholemeal loaf", "q": "800 g", "on": 0, "w": 1, "k": "wholemeal bread"}, {"id": "essential-large-potatoes", "g": "Vegetables", "i": "carrot", "n": "Large potatoes", "q": "4-pack", "on": 1, "w": 1, "k": "baking potatoes"}, {"id": "carrots", "g": "Vegetables", "i": "carrot", "n": "Carrots", "q": "1 kg", "on": 1, "w": 1, "k": "carrots"}, {"id": "onions", "g": "Vegetables", "i": "carrot", "n": "Onions", "q": "1 kg", "on": 1, "w": 1, "k": "onions"}, {"id": "essential-little-gem", "g": "Salad", "i": "tomato", "n": "Little gem lettuce", "q": "2 × 2-pack", "on": 0, "w": 1, "k": "little gem lettuce"}, {"id": "tomatoes", "g": "Salad", "i": "tomato", "n": "Tomatoes", "q": "4 packs", "on": 0, "w": 1, "k": "tomatoes"}, {"id": "cucumbers", "g": "Salad", "i": "tomato", "n": "Cucumbers", "q": "3", "on": 0, "w": 1, "k": "cucumber"}, {"id": "apples", "g": "Fruit and nuts", "i": "apple", "n": "Apples", "q": "6", "on": 0, "w": 1, "k": "apples"}, {"id": "bananas", "g": "Fruit and nuts", "i": "apple", "n": "Bananas", "q": "2", "on": 0, "w": 1, "k": "bananas"}, {"id": "unsalted-mixed-nuts", "g": "Fruit and nuts", "i": "apple", "n": "Unsalted mixed nuts", "q": "1 bag", "on": 1, "w": 0, "k": "mixed nuts"}, {"id": "mixed-berries", "g": "Frozen", "i": "snow", "n": "Mixed berries", "q": "1 kg", "on": 0, "w": 1, "k": "frozen mixed berries"}, {"id": "peas", "g": "Frozen", "i": "snow", "n": "Peas", "q": "900 g", "on": 0, "w": 0, "k": "frozen peas"}, {"id": "sweetcorn", "g": "Frozen", "i": "snow", "n": "Sweetcorn", "q": "907 g", "on": 0, "w": 0, "k": "frozen sweetcorn"}, {"id": "broccoli-and-cauliflower", "g": "Frozen", "i": "snow", "n": "Broccoli and cauliflower", "q": "900 g", "on": 0, "w": 1, "k": "frozen broccoli cauliflower"}, {"id": "whole-green-beans", "g": "Frozen", "i": "snow", "n": "Whole green beans", "q": "900 g", "on": 0, "w": 0, "k": "green beans"}, {"id": "sliced-peppers", "g": "Frozen", "i": "snow", "n": "Sliced peppers", "q": "500 g", "on": 0, "w": 0, "k": "frozen peppers"}, {"id": "corn-on-the-cob", "g": "Frozen", "i": "snow", "n": "Corn on the cob", "q": "2-pack", "on": 0, "w": 1, "k": "corn on the cob"}, {"id": "essential-frozen-spinach", "g": "Frozen", "i": "snow", "n": "Spinach", "q": "1 bag", "on": 0, "w": 0, "k": "frozen spinach"}, {"id": "chopped-tomatoes", "g": "Cupboard", "i": "tin", "n": "Chopped tomatoes", "q": "6 tins", "on": 1, "w": 1, "k": "chopped tomatoes"}, {"id": "tuna-in-spring-water", "g": "Cupboard", "i": "tin", "n": "Tuna in spring water", "q": "2 tins", "on": 0, "w": 1, "k": "tuna spring water"}, {"id": "napolina-orzo", "g": "Cupboard", "i": "tin", "n": "Orzo", "q": "500 g", "on": 1, "w": 0, "k": "orzo"}, {"id": "long-grain-rice", "g": "Cupboard", "i": "tin", "n": "Long grain rice", "q": "1 kg", "on": 1, "w": 0, "k": "long grain rice"}, {"id": "pasta", "g": "Cupboard", "i": "tin", "n": "Pasta", "q": "500 g", "on": 1, "w": 0, "k": "pasta"}, {"id": "spaghetti", "g": "Cupboard", "i": "tin", "n": "Spaghetti", "q": "500 g", "on": 1, "w": 0, "k": "spaghetti"}, {"id": "porridge-oats", "g": "Cupboard", "i": "tin", "n": "Porridge oats", "q": "1 kg", "on": 1, "w": 0, "k": "porridge oats"}, {"id": "honey-almond-granola", "g": "Cupboard", "i": "tin", "n": "Honey almond granola", "q": "1 kg", "on": 1, "w": 0, "k": "granola"}, {"id": "curry-powder-stock-cubes-gravy-granules", "g": "Cupboard", "i": "tin", "n": "Curry powder, stock cubes, gravy granules", "q": "", "on": 1, "w": 0, "k": "curry powder"}];
+// [meal, swap if not, amounts to cook for two]; first two are per person, from the meal plan
+const M=[
+[['2-egg omelette with peppers and onion, 1 slice wholemeal toast','No peppers: mushrooms, tomato or ham','4 eggs, 2 slices of toast'],['Chicken breast (150 g) salad wrap, apple','Chicken: 1 tin tuna or turkey slices. Apple: pear or orange','300 g chicken, 2 wraps, 2 apples'],['Chicken breast (150 g), 60 g (dry) rice, broccoli and carrots','Rice: 60 g (dry) orzo. Sides: any 2 from the list','300 g chicken, 120 g dry rice'],['200 g 0% Greek yoghurt and berries','Berries: banana or frozen berries','400 g yoghurt']],
+[['Porridge (50 g oats, skimmed milk) and 2 boiled eggs','2 Weetabix with skimmed milk','100 g oats, 4 eggs'],['Tuna (1 tin) jacket potato, side salad','Tuna: chicken, or 3 tbsp baked beans and 30 g light cheese','2 tins tuna, 2 potatoes'],['Chicken pasta: 150 g chicken, 75 g (dry) pasta, tomato sauce, side salad and green beans','Pasta: 75 g (dry) orzo. Sides: any 2 from the list','300 g chicken, 150 g dry pasta. Cook double for Wednesday lunch: 600 g chicken, 300 g pasta'],['Banana and 200 g Greek yoghurt','Banana: apple','2 bananas, 400 g yoghurt']],
+[['200 g Greek yoghurt, berries, 30 g granola','Granola: 30 g oats or 1 crushed Weetabix','400 g yoghurt, 60 g granola'],['Leftover chicken pasta','Chicken wrap or tuna jacket potato','Tuesday’s leftovers'],['Chicken breast (150 g), 60 g (dry) orzo, peas and sweetcorn','Orzo: 60 g (dry) rice. Sides: any 2 from the list','300 g chicken, 120 g dry orzo'],['2 boiled eggs','200 g Greek yoghurt','4 eggs']],
+[['3 boiled eggs, 1 slice wholemeal toast','Toast: 1 small wholemeal wrap','6 eggs, 2 slices of toast'],['Chicken and vegetable soup, 1 wholemeal roll','Shop-bought soup (under 300 kcal) and 2 boiled eggs','300 g chicken, 2 rolls'],['Spaghetti bolognese: 150 g 5% beef mince, 75 g (dry) pasta, side salad and green beans','Beef mince: turkey mince or chicken. Sides: any 2 from the list','300 g mince, 150 g dry spaghetti'],['Protein shake, apple','Shake: 200 g Greek yoghurt','2 shakes, 2 apples']],
+[['Porridge (50 g oats, skimmed milk) and 2 boiled eggs','2 Weetabix with skimmed milk','100 g oats, 4 eggs'],['Chicken salad wrap','Chicken: tuna or turkey slices','300 g chicken, 2 wraps'],['Chicken curry (light, tomato-based, no cream), 60 g (dry) rice, spinach and cauliflower','Rice: orzo. Takeaway night: grilled chicken kebab with salad, no chips','300 g chicken, 120 g dry rice'],['200 g Greek yoghurt and berries','Banana instead of berries','400 g yoghurt']],
+[['2-egg omelette with ham and tomato, 1 slice wholemeal toast','Ham: mushrooms or 30 g light cheese','4 eggs, 2 slices of toast'],['Chicken and rice bowl: 150 g chicken, 50 g (dry) rice, salad','Rice: orzo or pasta (same weight)','300 g chicken, 100 g dry rice'],['Homemade burger (5% beef mince), wholemeal bun, big salad and corn on the cob','Beef: chicken burger. No chips (or 100 g oven chips at most)','300 g mince, 2 rolls, 2 corn cobs'],['Handful of nuts (25 g), apple','Nuts: 2 rice cakes with 1 tsp peanut butter','50 g nuts, 2 apples']],
+[['200 g Greek yoghurt, berries, 30 g granola','Granola: 30 g oats or 1 crushed Weetabix','400 g yoghurt, 60 g granola'],['Roast chicken (no skin), 3 small roast potatoes, carrots and broccoli, a little gravy','Roast potatoes: boiled new potatoes. Chicken: turkey or lean beef','300 g chicken, 6 small roast potatoes'],['Light: 2-egg omelette with vegetables, side salad','Tuna salad','4 eggs'],['2 boiled eggs','200 g Greek yoghurt','4 eggs']]];
+const PREP=['Move 600 g of frozen chicken to the fridge for Tuesday’s pasta and Wednesday’s leftovers.','Put the leftover pasta in the fridge once it cools. Move 300 g of frozen chicken to the fridge for Wednesday dinner.','Move 300 g of frozen chicken (soup) and 300 g of frozen mince (bolognese) to the fridge. Buy the rest of the salad.','Move 600 g of frozen chicken to the fridge for Friday’s wraps and curry.','Move 300 g of frozen chicken (rice bowl) and 300 g of frozen mince (burgers) to the fridge.','Move 300 g of frozen chicken to the fridge for Sunday’s roast.','Move 600 g of frozen chicken to the fridge for Monday’s lunch and dinner. Do the next weekly shop.'];
+const SW=[['150 g chicken breast','Turkey breast, 1 tin tuna, or 150 g 5% beef mince'],['Eggs (boiled or omelette only)','200 g Greek yoghurt or 3 slices lean ham'],['0% Greek yoghurt','Cottage cheese or a protein shake'],['60 g dry rice','60 g dry orzo, 75 g dry pasta or 200 g potatoes'],['75 g dry pasta','75 g dry orzo or 60 g dry rice'],['50 g oats','2 Weetabix or 2 slices wholemeal toast'],['Protein shake','200 g Greek yoghurt or 2 boiled eggs'],['Fresh vegetables','Frozen vegetables (just as good)'],['Berries','Frozen berries, apple, banana, orange or pear']];
+const SIDES=['Broccoli','Green beans','Peas','Carrots','Side salad','Sweetcorn','Spinach','Cauliflower','Mushrooms','Courgette','Corn on the cob','Peppers'];
+const D=['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],K=['breakfast','lunch','dinner','snack'],KI=['egg','bread','steak','apple'],SH=['Tesco','Waitrose','Lidl'],P=['a','b'];
+const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),icon=i=>`<svg class="ic" aria-hidden="true"><use href="#i-${i}"/></svg>`;
+const T0=new Date(2027,0,4),add=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n),iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),from=s=>{const[a,b,c]=s.split('-');return new Date(+a,b-1,+c)},days=(a,b)=>Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/864e5),nice=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
+const lg=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},ls=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+// ---- saving. Each change is kept on this device at once, then sent. Changes made close together go in one save.
+// Stored as plan/shopping, plan/weights, plan/settings and one weeks/<Monday> document per week.
+const C=['items','extras','meals','weights','settings','weeks','slips'],blank=()=>Object.fromEntries(C.map(c=>[c,{}]));
+let db=null,live=false,ver=Date.now();const ST=Object.assign(blank(),lg('plan-cache',null)||lg('plan-data',{}));
+const PD=lg('plan-pending',{}),timer={},busy={},tries={}; // PD[document][list/id]={v,n}
+const monday=d=>iso(add(T0,Math.floor(days(T0,from(d))/7)*7));
+const where=(c,id,v)=>c==='items'||c==='extras'?'plan/shopping':c==='weights'||c==='settings'?'plan/'+c:'weeks/'+monday(c==='slips'?v.date:id.slice(0,10));
+const warn=t=>{$('warn').hidden=!t;$('warn').textContent=t};
+const keep=()=>{ls('plan-cache',ST);ls('plan-pending',PD)};
+const left=()=>Object.values(PD).reduce((a,d)=>a+Object.keys(d).length,0);
+function status(){const n=left(),e=$('save'),w=Object.keys(PD).some(d=>tries[d]>1);e.className=n?(w||!live?'wait':''):live?'ok':'';
+ e.textContent=n&&!db?`${n} ${n===1?'change':'changes'} kept on this device`:n?(w||!navigator.onLine?`Not online yet. ${n} ${n===1?'change':'changes'} kept on this device`:'Saving…'):live?'All changes saved':'Connecting…'}
+function put(c,id,v,ms=150){const d=where(c,id,v||ST[c][id]);if(v)ST[c][id]=v;else delete ST[c][id];(PD[d]??={})[c+'/'+id]={v:v||null,n:++ver};keep();status();later(d,ms)}
+function later(d,ms){clearTimeout(timer[d]);timer[d]=setTimeout(()=>send(d),ms)}
+async function send(d){clearTimeout(timer[d]);if(!db||busy[d]||!PD[d])return;busy[d]=1;const sent={...PD[d]},p={};
+ for(const k in sent){const i=k.indexOf('/');(p[k.slice(0,i)]??={})[k.slice(i+1)]=sent[k].v}
+ try{const r=db.doc(d);try{await r.update(p)}catch(e){if(e?.code!=='invalid_argument'||(await r.get()).exists)throw e;await r.set(p)}
+  for(const k in sent)if(PD[d][k]?.n===sent[k].n)delete PD[d][k];if(!Object.keys(PD[d]).length)delete PD[d];tries[d]=0}
+ catch{tries[d]=(tries[d]||0)+1}
+ busy[d]=0;keep();status();if(PD[d])later(d,tries[d]?Math.min(30000,1000*2**tries[d]):100)}
+const flush=()=>Object.keys(PD).forEach(send);
+addEventListener('online',flush);addEventListener('offline',status);addEventListener('pagehide',flush);document.addEventListener('visibilitychange',flush);
+// what is saved online, with this device's unsent changes on top
+const seen={plan:null,weeks:null};
+function take(q,c){if(q.metadata?.fromCache&&!q.docs.length)return;if(!q.metadata?.fromCache)live=true;seen[c]=q.docs.map(d=>d.data());
+ const own=c==='plan'?['items','extras','weights','settings']:['meals','weeks','slips'],n=blank();
+ for(const d of seen[c])for(const l of own)for(const[id,v]of Object.entries(d[l]||{}))if(v)n[l][id]={...v};
+ for(const d in PD)for(const k in PD[d]){const i=k.indexOf('/'),l=k.slice(0,i),id=k.slice(i+1);if(!own.includes(l))continue;if(PD[d][k].v)n[l][id]=PD[d][k].v;else delete n[l][id]}
+ for(const l of own){const ch=JSON.stringify(ST[l])!==JSON.stringify(n[l]);ST[l]=n[l];if(ch)dirty.add(F[l])}
+ keep();status();for(const f of dirty)paint(f);dirty.clear()}
+const dirty=new Set();
+// ---- meals
+let now=new Date(),off=days(T0,now),wk=Math.floor(off/7),day=off-wk*7;
+function meals(){const s=add(T0,wk*7);$('mtitle').textContent=`${D[day]} ${add(s,day).toLocaleDateString('en-GB',{day:'numeric',month:'long'})}`;
+ $('days').innerHTML=D.map((d,i)=>`<button id="d${i}" data-d="${i}" aria-label="${d}" aria-pressed="${i===day}" class="${wk*7+i===off?'now':''}">${d.slice(0,3)}<small>${add(s,i).getDate()}</small></button>`).join('');
+ $('mealgrid').innerHTML=K.map((k,j)=>{const m=M[day][j],id=iso(add(s,day))+'-'+k;return`<article class="meal ${k}"><header>${icon(KI[j])}<h3>${k[0].toUpperCase()+k.slice(1)}</h3></header><p class="big">${m[0]}</p><p><b>For two:</b> ${m[2]}</p><p class="mute"><b>If not:</b> ${m[1]}</p><label class="tk"><input type="checkbox" id="m-${id}" data-m="${id}" ${ST.meals[id]?.on?'checked':''}> Done</label></article>`}).join('');
+ $('prep').textContent=PREP[day]}
+$('days').onclick=e=>{const b=e.target.closest('[data-d]');if(b){day=+b.dataset.d;meals();$('d'+day).focus()}};
+$('wprev').onclick=()=>{wk--;meals()};$('wnext').onclick=()=>{wk++;meals()};
+$('mealgrid').onchange=e=>{const i=e.target.dataset.m;if(i)put('meals',i,{on:e.target.checked})};
+// ---- shopping
+// "on" means it is in the cupboard; everything stays on the one list
+let edit=false,undo=null;
+const list=()=>[...ITEMS.map(i=>{const s=ST.items[i.id]||{};return{...i,on:s.on??!!i.on,w:s.w??!!i.w,n:s.n||i.n,q:s.q??i.q,k:s.n||i.k}}),...Object.entries(ST.extras).map(([id,x])=>({id,g:'Added by you',i:'basket',n:x.n,q:x.q||'',k:x.n,on:!!x.on,w:!!x.w,x:1}))];
+function setItem(i,ch){if(i.x)put('extras',i.id,{...ST.extras[i.id],...ch});else put('items',i.id,{...ST.items[i.id],on:i.on,...ch})}
+function shop(){const L=list(),h=L.filter(i=>i.on).length;
+ $('cneed').textContent=`${L.length-h} to get`;$('chave').textContent=`${h} in the cupboard`;$('prog').style.width=(L.length?h/L.length*100:0)+'%';
+ $('edit').textContent=edit?'Done editing':'Edit';$('edit').setAttribute('aria-pressed',edit);
+ $('shops').innerHTML=[...new Set(L.map(i=>i.g))].map(g=>{const v=L.filter(i=>i.g===g);return`<section class="shop"><h3>${icon(v[0].i)}${E(g)}</h3><ul>${v.map(i=>{const id=E(i.id);return edit?`<li class="it ed"><input id="n-${id}" data-f="n" data-e="${id}" aria-label="Product" maxlength="80" value="${E(i.n)}"><input id="q-${id}" data-f="q" data-e="${id}" aria-label="Quantity of ${E(i.n)}" maxlength="20" value="${E(i.q)}"><label><input type="checkbox" id="w-${id}" data-w="${id}" ${i.w?'checked':''}>Every week</label>${i.x?`<button data-x="${id}" style="padding:0">Remove</button>`:''}</li>`
+  :`<li class="it ${i.on?'on':''}"><label><input type="checkbox" id="t-${id}" data-t="${id}" ${i.on?'checked':''}><span>${E(i.n)} <b>${E(i.q)}</b></span></label></li>`}).join('')}</ul></section>`}).join('')}
+const refocus=(f,id)=>{f();$(id)?.focus({preventScroll:true})};
+function said(t,ids){undo=ids;$('moved').innerHTML=t?`<b>${E(t)}</b> <button id="ub">Undo</button>`:'';if(t)$('ub').onclick=()=>{const L=list();for(const[id,on]of undo){const i=L.find(i=>i.id===id);if(i)setItem(i,{on})}said('');shop()}}
+$('shops').onchange=e=>{const t=e.target,d=t.dataset;if(d.t){const i=list().find(i=>i.id===d.t);if(i)setItem(i,{on:t.checked});said('');refocus(shop,t.id);return}
+ const i=list().find(i=>i.id===(d.w||d.e));if(!i)return;if(d.w)setItem(i,{w:t.checked});else{const v=t.value.trim();if(d.f!=='n'||v)setItem(i,{[d.f]:v})}
+ setTimeout(()=>refocus(shop,document.activeElement?.id))};
+$('shops').onclick=e=>{const b=e.target.closest('[data-x]');if(b){put('extras',b.dataset.x,null);shop()}};
+$('edit').onclick=()=>{edit=!edit;said('');shop()};
+$('reset').onclick=()=>{const o=list().filter(i=>i.on&&i.w);for(const i of o)setItem(i,{on:false});edit=false;said(o.length?`${o.length} weekly products need buying again.`:'All weekly products are already marked to get.',o.map(i=>[i.id,true]));shop()};
+$('addf').onsubmit=e=>{e.preventDefault();const n=$('an').value.trim();if(!n)return;put('extras','x'+Date.now().toString(36),{n,q:$('aq').value.trim(),on:false,w:false});$('an').value=$('aq').value='';shop();$('an').focus()};
+// ---- weight (kept in kg)
+let st=lg('plan-stones',false);const LB=.45359237,nm=p=>ST.settings.names?.[p]||(p==='a'?'Aris':'Christine');
+const wt=k=>{if(!st)return k.toFixed(1)+' kg';const l=Math.round(k/LB*10)/10,s=Math.floor(l/14);return`${s} st ${(l-s*14).toFixed(1).replace('.0','')} lb`},df=k=>{const v=st?k/LB:k,r=Math.round(v*10)/10;return(r>0?'+':r<0?'−':'')+Math.abs(r).toFixed(1)+(st?' lb':' kg')};
+const rows=p=>Object.entries(ST.weights).filter(([,w])=>w.who===p&&w.kg>0&&/^\d{4}-\d\d-\d\d$/.test(w.date)).map(([id,w])=>({id,...w})).sort((a,b)=>a.date<b.date?-1:1);
+function units(){$('unit').checked=st;$('u1').textContent=st?'Stones':'Weight (kg)';$('l2').hidden=!st;const w=$('w1');w.step=st?1:.1;w.min=st?4:30;w.max=st?47:300}
+function weight(){const R={a:rows('a'),b:rows('b')},w=$('who').value||'a';$('who').innerHTML=P.map(p=>`<option value="${p}">${E(nm(p))}</option>`).join('');$('who').value=w;
+ $('ppl').innerHTML=P.map(p=>{const r=R[p],l=r.at(-1);return`<div class="pp p${p}"><h3>${E(nm(p))}</h3>${l?`<p class="now">${wt(l.kg)}</p><p>${r.length>1?`${df(l.kg-r[0].kg)} since ${nice(from(r[0].date))}`:'First weigh-in'}, last on ${nice(from(l.date))}</p>`:'<p class="now">–</p><p>No weights yet</p>'}</div>`}).join('');
+ $('log').innerHTML=P.map(p=>R[p].length?`<details open><summary>${E(nm(p))}’s weights</summary><table><thead><tr><th>Date</th><th>Weight</th><th>Change</th><th></th></tr></thead><tbody>${R[p].map((r,i,a)=>`<tr><td>${nice(from(r.date))}</td><td>${wt(r.kg)}</td><td>${i?df(r.kg-a[i-1].kg):''}</td><td><button data-w="${E(r.id)}" aria-label="Remove ${nice(from(r.date))}">Remove</button></td></tr>`).reverse().join('')}</tbody></table></details>`:'').join('');
+ for(const p of P)if(document.activeElement!==$('n'+p))$('n'+p).value=nm(p);chart(R)}
+function chart(R=null){R??={a:rows('a'),b:rows('b')};const s=$('chart'),W=s.clientWidth;if(!W)return;const H=300,l=52,r=16,t=26,b=30,A=[...R.a,...R.b].map(x=>x.date).sort(),x0=A[0]?from(A[0]):add(T0,Math.floor(off/7)*7),n=Math.max(35,A.length?days(x0,from(A.at(-1))):0),u=st?LB:1;
+ const S=P.map(p=>R[p].map(x=>[days(x0,from(x.date)),(x.kg-R[p][0].kg)/u])),V=S.flat().map(v=>v[1]),step=[1,2,5,10,20,50].find(q=>(Math.max(1,...V)-Math.min(-3,...V))/q<=6)||100,hi=Math.ceil(Math.max(1,...V)/step)*step,lo=Math.floor(Math.min(-3,...V)/step)*step;
+ const X=d=>l+d/n*(W-l-r),Y=v=>t+(hi-v)/(hi-lo)*(H-t-b);let o=`<text x="0" y="14">${st?'Pounds':'Kilograms'}</text>`;
+ for(let v=lo;v<=hi;v+=step)o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)" stroke-width="${v?1:2}"/><text x="${l-8}" y="${Y(v)+4}" text-anchor="end">${v>0?'+':v<0?'−':''}${Math.abs(v)}</text>`;
+ const g=Math.max(1,Math.ceil(n/7/Math.max(2,Math.floor((W-l)/75))))*7;for(let d=0;d<=n;d+=g)o+=`<text x="${X(d)}" y="${H-8}" text-anchor="${d+g>n?'end':d?'middle':'start'}">${nice(add(x0,d))}</text>`;
+ const ends=[];S.forEach((q,i)=>{if(!q.length)return;const c=i?'var(--org)':'var(--blue)';o+=`<polyline fill="none" stroke="${c}" stroke-width="3" points="${q.map(v=>X(v[0])+','+Y(v[1])).join(' ')}"/>`+q.map(v=>`<circle cx="${X(v[0])}" cy="${Y(v[1])}" r="5" fill="${c}"/>`).join('');const e=q.at(-1);ends.push({x:X(e[0]),y:Y(e[1])-12,c,n:nm(P[i])})});
+ if(ends.length>1&&Math.abs(ends[0].y-ends[1].y)<40&&Math.abs(ends[0].x-ends[1].x)<110)(ends[0].y>ends[1].y?ends[0]:ends[1]).y+=36;
+ for(const e of ends)o+=`<text x="${e.x}" y="${e.y}" text-anchor="${e.x>W-90?'end':e.x<l+40?'start':'middle'}" style="fill:${e.c};font-weight:800">${E(e.n)}</text>`;
+ if(!ends.length)o+=`<text x="${l+(W-l-r)/2}" y="${H/2+20}" text-anchor="middle">Your lines start here after the first weigh-in</text>`;s.innerHTML=o}
+$('unit').onchange=()=>{st=$('unit').checked;ls('plan-stones',st);$('w1').value=$('w2').value='';units();weight()};
+$('wf').onsubmit=e=>{e.preventDefault();const a=parseFloat($('w1').value),kg=st?(a*14+(parseFloat($('w2').value)||0))*LB:a,d=$('wd').value,p=$('who').value;if(!(kg>=25&&kg<=320)||!d){$('wmsg').textContent='Check the weight and the date.';return}
+ const id=p+'-'+d,had=ST.weights[id];put('weights',id,{who:p,date:d,kg:Math.round(kg*100)/100});$('wmsg').textContent=`${had?'Updated':'Saved'}: ${nm(p)}, ${wt(kg)} on ${nice(from(d))}.`;$('w1').value=$('w2').value='';weight()};
+$('log').onclick=e=>{const b=e.target.closest('[data-w]');if(!b)return;const o=ST.weights[b.dataset.w];put('weights',b.dataset.w,null);weight();$('wmsg').innerHTML='Removed. <button type="button" id="uw">Undo</button>';$('uw').onclick=()=>{put('weights',b.dataset.w,o);$('wmsg').textContent='Put back.';weight()}};
+for(const p of P)$('n'+p).onchange=()=>{put('settings','names',{a:nm('a'),b:nm('b'),[p]:$('n'+p).value.trim()||(p==='a'?'Aris':'Christine')});weight()};
+// ---- weekly reflection
+const RT=['Fully','Mostly','About half','A little','Not at all'],TX=['good','hard','next'],who=p=>p==='both'?'Both of us':nm(p);
+const mon=(w=wk)=>iso(add(T0,w*7)),doneOn=d=>K.filter(k=>ST.meals[iso(d)+'-'+k]?.on).length,wkOf=d=>Math.floor(days(T0,from(d))/7);
+const slips=w=>Object.entries(ST.slips).map(([id,x])=>({id,...x})).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x.date)&&wkOf(x.date)===w).sort((a,b)=>a.date<b.date?-1:a.date>b.date?1:0);
+const long=d=>d.toLocaleDateString('en-GB',{day:'numeric',month:'long'});
+function refl(){const s=add(T0,wk*7),L=slips(wk),Y=D.map((_,i)=>doneOn(add(s,i))),tot=Y.reduce((a,b)=>a+b,0),m=mon();
+ $('rtitle').textContent=`Week of ${long(s)} to ${long(add(s,6))}`;
+ $('rsum').textContent=`${tot} of 28 meals ticked as done, ${L.length} off-plan ${L.length===1?'moment':'moments'}.`;
+ $('rdays').innerHTML=D.map((d,i)=>{const n=L.filter(x=>x.date===iso(add(s,i))).length;return`<div><b>${d.slice(0,3)}</b><span class="dots" role="img" aria-label="${Y[i]} of 4 meals done">${K.map((_,j)=>`<i class="${j<Y[i]?'y':''}"></i>`).join('')}</span><span class="off" style="display:block">${n?n+' off':''}</span></div>`}).join('');
+ $('rates').innerHTML=P.map(p=>`<fieldset class="rate"><legend>How far did ${E(nm(p))} keep to the plan?</legend><div>${RT.map((r,i)=>`<button type="button" id="r-${p}-${i}" data-r="${p}-${i}" aria-pressed="${ST.weeks[m+'-r'+p]?.v===i}">${r}</button>`).join('')}</div></fieldset>`).join('');
+ const o=$('sd').value,q=$('sp').value;$('sd').innerHTML=D.map((d,i)=>`<option value="${i}">${d}</option>`).join('');$('sd').value=o||day;$('sp').innerHTML=['both',...P].map(p=>`<option value="${p}">${E(who(p))}</option>`).join('');$('sp').value=q||'both';
+ $('slog').innerHTML=L.map(x=>`<div class="row"><div><b>${D[(new Date(from(x.date)).getDay()+6)%7]}, ${E(String(x.meal||'').toLowerCase())}: ${E(x.kind)}</b><p>${E(who(x.who))}${x.note?'. '+E(x.note):''}</p></div><button data-s="${E(x.id)}" aria-label="Remove ${E(x.kind)}">Remove</button></div>`).join('')||'<p class="mute">None added this week.</p>';
+ for(const t of TX){const e=$('t'+t);if(document.activeElement!==e)e.value=ST.weeks[m+'-'+t]?.v||''}
+ const W=new Set([...Object.keys(ST.weeks).filter(k=>ST.weeks[k].v!==''&&ST.weeks[k].v!=null).map(k=>wkOf(k.slice(0,10))),...Object.values(ST.slips).map(x=>wkOf(x.date||'')),...Object.keys(ST.meals).filter(k=>ST.meals[k].on).map(k=>wkOf(k.slice(0,10)))].filter(w=>Number.isInteger(w)&&w!==wk));
+ $('past').innerHTML=W.size?'<h3>Other weeks</h3>'+[...W].sort((a,b)=>b-a).map(w=>{const k=mon(w),n=add(T0,w*7),y=D.reduce((a,_,i)=>a+doneOn(add(n,i)),0),l=slips(w).length,x=ST.weeks[k+'-next']?.v;return`<div class="row"><div><b>${long(n)} to ${long(add(n,6))}</b><p>${P.map(p=>`${E(nm(p))}: ${RT[ST.weeks[k+'-r'+p]?.v]?.toLowerCase()||'not rated'}`).join('. ')}. ${y} of 28 meals done, ${l} off plan.</p>${x?`<p class="mute">Next step: ${E(x)}</p>`:''}</div><button data-k="${w}">Open</button></div>`}).join(''):''}
+const goWk=w=>{flush();wk=w;$('smsg').textContent='';document.activeElement?.blur?.();meals();refl()};
+$('rprev').onclick=()=>goWk(wk-1);$('rnext').onclick=()=>goWk(wk+1);$('past').onclick=e=>{const b=e.target.closest('[data-k]');if(b){goWk(+b.dataset.k);scrollTo(0,0)}};
+$('rates').onclick=e=>{const b=e.target.closest('[data-r]');if(!b)return;const[p,i]=b.dataset.r.split('-'),id=mon()+'-r'+p;put('weeks',id,ST.weeks[id]?.v===+i?null:{v:+i});refocus(refl,b.id)};
+$('sf').onsubmit=e=>{e.preventDefault();put('slips','s'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),{date:iso(add(T0,wk*7+ +$('sd').value)),meal:$('sm').value,who:$('sp').value,kind:$('sk').value,note:$('sn').value.trim()});$('sn').value='';$('smsg').textContent='';refl()};
+$('slog').onclick=e=>{const b=e.target.closest('[data-s]');if(!b)return;const id=b.dataset.s,o=ST.slips[id];put('slips',id,null);refl();$('smsg').innerHTML='Removed. <button type="button" id="us">Undo</button>';$('us').onclick=()=>{put('slips',id,o);$('smsg').textContent='';refl()}};
+for(const t of TX)$('t'+t).oninput=()=>put('weeks',mon()+'-'+t,{v:$('t'+t).value},700);
+// ---- swaps, tabs, start
+$('sides').innerHTML=SIDES.map(s=>`<li>${s}</li>`).join('');$('sw').innerHTML=SW.map(s=>`<li><b>${s[0]}</b>${s[1]}</li>`).join('');
+const head=()=>{$('when').textContent=now.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long',year:'numeric'})};head();
+const tick=()=>{const n=new Date();if(iso(n)===iso(now))return;const o=off;now=n;off=days(T0,n);if(wk*7+day===o){wk=Math.floor(off/7);day=off-wk*7}head();meals()};document.addEventListener('visibilitychange',tick);setInterval(tick,60000);
+const U={Tesco:'https://www.tesco.com/shop/en-GB/search?query=',Waitrose:'https://www.waitrose.com/ecom/shop/search?searchTerm=',Lidl:'https://www.lidl.co.uk/q/search?q='};
+const links=q=>SH.map(s=>`<a class="${s}" href="${U[s]+encodeURIComponent(q).replace(/'/g,'%27')}" target="_blank" rel="noopener" aria-label="${E(q)} at ${s}">${s}</a>`).join('');
+function find(){const q=$('pq').value.trim();$('pql').innerHTML=q?links(q):'<span class="mute">Type a product to get its three links.</span>'}$('pq').oninput=find;
+function prices(){$('pl').innerHTML=list().sort((a,b)=>a.on-b.on).map(i=>`<li><span>${E(i.n)}${i.on?' <small>in the cupboard</small>':''}</span><div class="lk">${links(i.k)}</div></li>`).join('');find()}
+const V=['meals','shopping','weight','reflection','swaps','prices'];
+function tab(top){let h=location.hash.slice(1);if(!V.includes(h))h='meals';for(const v of V)$('v-'+v).hidden=v!==h;for(const a of document.querySelectorAll('nav a'))a.hash==='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current');if(h==='weight')chart();if(h==='prices')prices();if(h==='reflection')refl();if(top===true)scrollTo(0,0)}
+addEventListener('hashchange',()=>tab(true));
+const F={items:()=>{shop();if(!$('v-prices').hidden)prices()},extras:()=>{shop();if(!$('v-prices').hidden)prices()},meals:()=>{meals();refl()},weights:weight,settings:()=>{weight();refl()},weeks:refl,slips:refl};
+function paint(f){const a=document.activeElement;if(a?.matches?.('#shops :is(input:not([type=checkbox]))')&&(f===F.items||f===F.extras))return;refocus(f,a?.id)}
+$('wd').value=iso(now);units();meals();shop();weight();refl();tab();
+const ro=new ResizeObserver(()=>chart());ro.observe($('chart'));
+const FI=['an','aq','pq','who','wd','w1','w2','sd','sm','sp','sk','sn'],hot=window.claude?.hot;hot?.snapshot?.(()=>({f:FI.map(i=>[i,$(i).value]),wk,day}));
+const back=d=>{if(!d?.f)return;for(const[i,v]of d.f)if($(i))$(i).value=v;wk=d.wk;day=d.day;meals();refl();find()};hot?.ready?hot.ready(back):back(hot?.data);
+// changes made before this way of saving was added
+if(lg('plan-data',null)){const o=lg('plan-data',{});for(const c of C)for(const[id,v]of Object.entries(o[c]||{}))try{put(c,id,v)}catch{}try{localStorage.removeItem('plan-data');localStorage.removeItem('plan-unsaved')}catch{}}
+// ---- online saving with Firebase: one shared household login, one private database
+status();(async()=>{const cfg=typeof firebaseConfig==='undefined'?null:firebaseConfig;
+ if(!cfg?.apiKey||!cfg.projectId){warn('Online saving is not set up yet. Paste your Firebase settings into firebase-config.js. Changes are kept on this device until then.');$('save').textContent='Kept on this device';return}
+ let A,S,app;try{const u='https://www.gstatic.com/firebasejs/13.5.1/firebase-';let a;[a,A,S]=await Promise.all(['app','auth','firestore'].map(m=>import(u+m+'.js')));app=a.initializeApp(cfg)}
+ catch{warn('Can’t reach the online list. Changes are kept on this device. Reload the page when you are back online.');return}
+ const auth=A.getAuth(app),fs=S.getFirestore(app);
+ const gone=p=>Object.fromEntries(Object.entries(p).map(([l,o])=>[l,Object.fromEntries(Object.entries(o).map(([k,v])=>[k,v===null?S.deleteField():v]))]));
+ const box={doc:d=>({update:p=>S.setDoc(S.doc(fs,d),gone(p),{merge:true})})};
+ let stops=[],t;
+ A.onAuthStateChanged(auth,user=>{stops.forEach(f=>f());stops=[];clearTimeout(t);$('login').hidden=!!user;$('out').hidden=!user;live=false;db=user?box:null;warn('');status();
+  if(!user){$('save').textContent='Not signed in';return}
+  t=setTimeout(()=>{if(!live)warn('Can’t reach your saved list yet. Your changes are kept on this device and will be sent as soon as it connects.')},10000);
+  stops=['plan','weeks'].map(c=>S.onSnapshot(S.collection(fs,c),{includeMetadataChanges:true},q=>{take(q,c);if(live){clearTimeout(t);warn('')}},e=>{clearTimeout(t);live=false;status();warn(e.code==='permission-denied'?'This login is not allowed to open the list. Check the User UID in your Firestore rules.':'Live updates have stopped. Reload the page to carry on.')}));flush()});
+ $('login').onsubmit=async e=>{e.preventDefault();const b=$('lb');b.disabled=true;$('lm').textContent='Signing in…';
+  try{await A.signInWithEmailAndPassword(auth,$('le').value.trim(),$('lp').value);$('lp').value='';$('lm').textContent=''}
+  catch(x){$('lm').textContent=/network/.test(x.code)?'No internet connection. Try again.':/too-many/.test(x.code)?'Too many tries. Wait a few minutes.':/credential|password|user|email/.test(x.code)?'That email or password is not right.':'Could not sign in ('+(x.code||'unknown error')+').'}
+  b.disabled=false};
+ $('out').onclick=async()=>{const n=left();if(n&&!confirm(`${n} ${n===1?'change has':'changes have'} not been saved online and will be lost. Sign out?`))return;
+  await A.signOut(auth);for(const k in PD)delete PD[k];try{localStorage.removeItem('plan-cache');localStorage.removeItem('plan-pending')}catch{}location.reload()};
+})();
+}</script></body></html>
